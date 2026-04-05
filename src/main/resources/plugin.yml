@@ -1,0 +1,15 @@
+name: PathMaker
+version: ${version}
+main: com.example.pathmaker.PathMaker
+api-version: '1.21'
+depend: [ProtocolLib]
+authors: [OpenAI]
+description: Records /coords output into ordered path files.
+commands:
+  pathmaker:
+    description: Record and save ordered coordinate paths.
+    usage: /pathmaker <start|stop|resume|create|cancel|status>
+    permission: pathmaker.use
+permissions:
+  pathmaker.use:
+    default: true
